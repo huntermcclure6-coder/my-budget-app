@@ -1,0 +1,19 @@
+{
+  "name": "My Budget",
+  "short_name": "My Budget",
+  "description": "Zero-based monthly budget synced to Google Sheets & Gmail",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#120d1d",
+  "theme_color": "#120d1d",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
