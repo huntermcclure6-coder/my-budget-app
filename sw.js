@@ -1,6 +1,6 @@
 // Minimal Service Worker required by Chrome to enable native PWA installation.
 // All live data still flows directly through your Google Apps Script iframe.
-const CACHE_NAME = 'my-budget-shell-v1';
+const CACHE_NAME = 'my-budget-shell-v2';
 const SHELL_FILES = ['./', './index.html', './manifest.json', './icon.svg'];
 
 self.addEventListener('install', event => {
